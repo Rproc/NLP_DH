@@ -18,7 +18,7 @@ Atividade prática de **Processamento de Linguagem Natural (PLN)** aplicada a **
 | `Regex_for_Sentiment_Analysis.ipynb` | Notebook Jupyter com o passo a passo de pré-processamento via `re` |
 | `Tweets_Mg.csv` | Conjunto de dados de tweets em português utilizado na atividade |
 | `tweets.txt` | Textos extraídos da coluna `Text` do CSV |
-| `LICENSE` | Licença GPL v3 |
+| `LICENSE` | Licença MIT |
 
 ## Requisitos e execução
 
